@@ -1,0 +1,6 @@
+.buttons{
+    @apply rounded-full bg-white font-bold transition-all duration-200 transform hover:scale-105 p-2 active:scale-95;
+}
+.details{
+    @apply pl-4 -my-0.5 font-bold text-white;
+}
